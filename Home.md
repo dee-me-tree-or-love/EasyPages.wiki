@@ -1,6 +1,6 @@
 # Hello, reader :v:
 
-This is a wiki of a laravel project developed by Daniel and Dmitrii for WEB3.
+This is a wiki of a laravel project developed by Daniel and Dmitrii.
 
 ## Workflow:
 
