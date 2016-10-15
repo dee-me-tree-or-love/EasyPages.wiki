@@ -1,6 +1,6 @@
 # Hello, reader :v:
 
-This is a wiki of a laravel project developed by Daniel and Dmitrii.
+This is a wiki of a laravel + ionic project developed by Daniel and Dmitrii.
 
 ## Workflow:
 
