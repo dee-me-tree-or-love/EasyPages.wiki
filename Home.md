@@ -19,7 +19,6 @@ All features/fixes/experiments and other "funny" (aka. buggy-prone :bug:) stuff 
 
 ### Methods:
 The parts of the weekly assignments will be implemented in separate (sometimes combined) branches derived from the development and merged back once the objective is reached. Once all the tasks are covered and the version of an application in the `development` is stable and working it can be merged to `master` and deployed to **IRIS**. :boom: DONE!     
-IRIS application location: http://i339282.iris.fhict.nl/
 
 ## Afterword or P.S: 
 
